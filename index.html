@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mahekdeep Kaur - software engineer building thoughtful web experiences and AI-enabled products."
+    />
+    <title>Mahekdeep Kaur - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Home">MK<span>.</span></a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch color theme">Theme</button>
+        <button class="palette-open" type="button" aria-label="Open quick navigation">Menu</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section reveal" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse"></span>AVAILABLE FOR NEW OPPORTUNITIES</p>
+          <h1>Mahekdeep Kaur</h1>
+          <p class="lede">
+            Software engineer focused on modern web experiences, product-minded frontend work,
+            and practical AI integration.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">Explore selected work <span aria-hidden="true">-></span></a>
+            <a class="button text" href="#contact">Start a conversation <span aria-hidden="true">^</span></a>
+          </div>
+        </div>
+
+        <div class="hero-terminal" aria-label="Portfolio status">
+          <div class="terminal-top">
+            <span></span>
+            <span></span>
+            <span></span>
+            <p>mahekdeep.workspace</p>
+          </div>
+          <div class="terminal-body">
+            <p><i>const</i> engineer = {</p>
+            <p class="indent">name: <b>"Mahekdeep Kaur"</b>,</p>
+            <p class="indent">focus: [<b>"Frontend"</b>, <b>"AI integration"</b>],</p>
+            <p class="indent">location: <b>"Delhi, India"</b>,</p>
+            <p class="indent">status: <strong>"Open to collaborate"</strong></p>
+            <p>};</p>
+            <div class="terminal-line">
+              <span aria-hidden="true">></span>
+              <span class="typing">building useful product experiences</span>
+            </div>
+          </div>
+          <div class="terminal-footer">
+            <span>01 / 04</span>
+            <span>DELHI, INDIA</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Core strengths">
+        <div>
+          REACT.JS <b>*</b> TYPESCRIPT <b>*</b> AI INTEGRATION <b>*</b> PRODUCT THINKING
+          <b>*</b> REST APIS <b>*</b> REACT.JS <b>*</b> TYPESCRIPT <b>*</b> AI INTEGRATION <b>*</b>
+        </div>
+      </section>
+
+      <section class="section work reveal" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / SELECTED WORK</p>
+            <h2>Open a project.</h2>
+          </div>
+          <p class="section-note">
+            Select a category or open a project to inspect the brief, contribution, and toolkit.
+          </p>
+        </div>
+        <div class="project-toolbar" aria-label="Project filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="ai">AI</button>
+          <button class="filter" type="button" data-filter="frontend">Frontend</button>
+          <button class="filter" type="button" data-filter="platform">Platform</button>
+        </div>
+        <div class="project-grid" id="projectGrid"></div>
+      </section>
+
+      <section class="section experience reveal" id="experience">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / EXPERIENCE LOG</p>
+            <h2>Building with<br />real constraints.</h2>
+          </div>
+          <p class="section-note">
+            Frontend engineering, team delivery, applied AI, and public product experiences.
+          </p>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      <section class="section stack reveal" id="stack">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / TOOLKIT</p>
+            <h2>A deliberate stack.</h2>
+          </div>
+          <p class="section-note">Tools used to turn an idea into a maintainable product experience.</p>
+        </div>
+        <div class="skill-layout">
+          <div class="skill-orbit" aria-label="Interactive skill map" data-mode="frontend">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <span class="core">MK</span>
+            <button class="node n1" type="button" data-stack="frontend">React</button>
+            <button class="node n2" type="button" data-stack="frontend">TypeScript</button>
+            <button class="node n3" type="button" data-stack="backend">Spring Boot</button>
+            <button class="node n4" type="button" data-stack="ai">LLMs</button>
+            <button class="node n5" type="button" data-stack="delivery">REST</button>
+          </div>
+          <div>
+            <div class="stack-list" id="stackList"></div>
+            <article class="stack-detail" id="stackDetail" aria-live="polite"></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sites reveal">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">04 / ON THE WEB</p>
+            <h2>Live, not hypothetical.</h2>
+          </div>
+          <p class="section-note">Public websites connected to the work in Mahekdeep's resume.</p>
+        </div>
+        <div class="site-list">
+          <a href="https://www.appgallop.com/" target="_blank" rel="noreferrer">
+            <span>01</span>
+            <strong>AppGallop</strong>
+            <i>Cloud commerce and marketplace platform</i>
+            <b aria-hidden="true">^</b>
+          </a>
+          <a href="https://bruleebakeboutique.com/" target="_blank" rel="noreferrer">
+            <span>02</span>
+            <strong>Brulee Bake Boutique</strong>
+            <i>Online bakery and ordering experience</i>
+            <b aria-hidden="true">^</b>
+          </a>
+          <a href="https://iconixstar.com/" target="_blank" rel="noreferrer">
+            <span>03</span>
+            <strong>IconixStar</strong>
+            <i>Online marketplace for creative professionals</i>
+            <b aria-hidden="true">^</b>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact reveal" id="contact">
+        <div>
+          <p class="eyebrow">05 / NEXT MOVE</p>
+          <h2>Have a useful<br /><em>problem?</em></h2>
+        </div>
+        <div class="contact-side">
+          <p>
+            Interested in frontend and software engineering opportunities where product craft,
+            collaboration, and real-world impact matter.
+          </p>
+          <a class="email-link" href="mailto:Maheksehgal2805@gmail.com">
+            Maheksehgal2805@gmail.com <span aria-hidden="true">^</span>
+          </a>
+          <div class="socials">
+            <a id="githubLink" href="#" aria-label="GitHub profile">GitHub</a>
+            <a id="linkedinLink" href="#" aria-label="LinkedIn profile">LinkedIn</a>
+            <button class="copy-email" type="button">Copy email</button>
+            <a class="resume-link" href="https://drive.google.com/drive/folders/1NfnGBrEzKXWK6Y_elFMV6lv1hIjcdKj-" download>Download resume</a>
+          </div>
+          <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; <span id="year"></span> Mahekdeep Kaur</span>
+      <span>DESIGNED AS A WORKSPACE, NOT A BROCHURE.</span>
+    </footer>
+
+    <dialog id="projectDialog" aria-labelledby="dialogTitle">
+      <button class="close" type="button" aria-label="Close project details">x</button>
+      <div id="dialogContent"></div>
+    </dialog>
+
+    <dialog id="commandDialog" aria-labelledby="commandTitle">
+      <div class="command-head">
+        <strong id="commandTitle">Quick navigation</strong>
+        <button class="close" type="button" aria-label="Close quick navigation">x</button>
+      </div>
+      <div class="command-options">
+        <a href="#work">01 <span>Selected work</span></a>
+        <a href="#experience">02 <span>Experience log</span></a>
+        <a href="#stack">03 <span>Toolkit</span></a>
+        <a href="#contact">04 <span>Contact</span></a>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
