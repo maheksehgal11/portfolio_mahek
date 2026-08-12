@@ -67,7 +67,7 @@ const projects = [
 
 const experience = [
   {
-    period: "APRIL 2025 - PRESENT",
+    period: "APRIL 2025 - JULY 2026",
     role: "Software Developer",
     org: "AppGallop Pvt Ltd",
     detail:
