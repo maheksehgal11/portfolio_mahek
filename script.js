@@ -6,45 +6,46 @@ const projects = [
     title: "Document intelligence with OCR",
     accent: "violet",
     summary:
-      "An OCR-focused workflow designed to turn document information into usable, searchable output.",
+      "A professional OCR-based document processing system for extracting and processing information from PDFs and documents.",
     contribution: [
-      "OCR-driven document processing",
-      "AI-assisted information workflows",
-      "Product-focused implementation",
+      "Python-based OCR processing",
+      "Backend and API integration",
+      "Live server deployment",
     ],
-    impact: "Reduced the gap between raw documents and structured decisions.",
-    stack: ["OCR", "AI integration", "JavaScript"],
+    impact: "Turned document-heavy workflows into structured, usable information for enterprise work.",
+    stack: ["Python", "OCR", "AI processing", "API integration"],
   },
   {
     id: "support",
     category: "ai",
     type: "ENTERPRISE TOOL",
-    title: "Support response accelerator",
+    title: "AI support response tool",
     accent: "amber",
     summary:
-      "A support-response tool for a Tata context, oriented around helping teams move from tickets to clear next actions.",
+      "A Grammarly Clone-style support response tool built for Tata using React.js and the Google Gemini API.",
     contribution: [
-      "Response-assistance workflow",
-      "Enterprise support context",
-      "Operational UX",
+      "Response generation",
+      "Conversation summarization",
+      "Suggested replies and reply-quality assistance",
     ],
-    impact: "Made recurring support work easier to scan, prioritize, and answer.",
-    stack: ["LLMs", "REST APIs", "Product design"],
+    impact: "Helped support teams produce clearer replies and move faster through recurring conversations.",
+    stack: ["React.js", "JavaScript", "Google Gemini API", "LLMs"],
   },
   {
     id: "athena",
     category: "platform",
     type: "PLATFORM WORK",
-    title: "Athena experience",
+    title: "Athena AI enterprise features",
     accent: "blue",
-    summary: "Platform work delivered as part of a broader production software environment.",
+    summary:
+      "AI-powered enterprise features delivered for the Athena project inside a broader production software environment.",
     contribution: [
-      "Frontend implementation",
-      "Cross-functional collaboration",
-      "Production delivery",
+      "AI agents and prompt-engineering workflows",
+      "LLM integrations",
+      "Guided product tours and intelligent support features",
     ],
-    impact: "Contributed to a product surface built for real users and operational constraints.",
-    stack: ["React.js", "TypeScript", "APIs"],
+    impact: "Contributed intelligent product assistance in a platform built for real operational constraints.",
+    stack: ["React.js", "TypeScript", "LLM integration", "APIs"],
   },
   {
     id: "web",
@@ -57,67 +58,67 @@ const projects = [
     contribution: [
       "Website implementation",
       "Responsive frontend work",
-      "Live product experiences",
+      "Reusable React components",
     ],
     impact: "Helped brands present clearer product journeys across device sizes.",
-    stack: ["React.js", "JavaScript", "CSS"],
+    stack: ["React.js", "TypeScript", "JSP", "HTML5", "CSS3"],
   },
 ];
 
 const experience = [
   {
-    period: "2024 - PRESENT",
-    role: "Software Engineer / Frontend Developer",
-    org: "AppGallop",
+    period: "APRIL 2025 - PRESENT",
+    role: "Software Developer",
+    org: "AppGallop Pvt Ltd",
     detail:
-      "Contributing to cloud commerce and marketplace product experiences, with frontend engineering and AI integration work.",
+      "Developing production-ready web applications with React.js, TypeScript, JSP, HTML5, CSS3, JavaScript, REST APIs, and Spring Boot integrations.",
   },
   {
-    period: "2023 - 2024",
-    role: "Team Lead",
-    org: "Excelerate",
+    period: "JUNE 2026 - JULY 2026",
+    role: "Prompt Engineering Internship (Team Lead)",
+    org: "Excelerate (RIT 0806)",
     detail:
-      "Led collaborative delivery work, balancing team coordination with building a clear, usable outcome.",
+      "Led a team of six through weekly prompt-engineering deliverables, prompt design, experimentation, evaluation, and AI workflow documentation.",
   },
   {
     period: "SELECTED PRACTICE",
-    role: "AI + OCR product projects",
-    org: "Independent / project work",
+    role: "AI + OCR enterprise projects",
+    org: "Professional project work",
     detail:
-      "Explored applied AI, OCR, and workflow tools where the experience has to be understandable as well as technically capable.",
+      "Delivered LLM-based response generation, conversation summarization, OCR document processing, and intelligent support features.",
   },
 ];
 
 const stacks = {
   frontend: {
     label: "Frontend systems",
-    tools: "React.js / TypeScript / JavaScript / HTML / CSS",
+    tools: "React.js / TypeScript / JavaScript ES6+ / JSP / HTML5 / CSS3 / Sass",
     detail:
-      "Builds responsive, accessible interfaces with reusable UI patterns and product-focused interaction states.",
+      "Builds responsive, high-performance interfaces with reusable React components, React Router, MUI 5, Styled Components, Bootstrap, and jQuery when the product context calls for it.",
   },
   backend: {
     label: "Application and API",
-    tools: "Java / Spring Boot / REST APIs / MySQL",
+    tools: "Java / Spring Boot / REST APIs / PostgreSQL / API integration",
     detail:
       "Comfortable connecting frontend surfaces to APIs, data models, and backend workflows.",
   },
   ai: {
     label: "AI and automation",
-    tools: "LLMs / OCR / AI-assisted workflows",
+    tools: "Generative AI / Prompt engineering / Google Gemini API / LLMs / OCR",
     detail:
-      "Uses AI where it helps people move faster through documents, support tasks, or repetitive decisions.",
+      "Uses AI where it helps people move faster through documents, support conversations, guided product flows, and repetitive decisions.",
   },
   delivery: {
-    label: "Delivery",
-    tools: "Git / Postman / Agile collaboration",
+    label: "Quality and delivery",
+    tools: "Git / GitHub / Selenium Java / Agile Scrum / Code review / Server deployment",
     detail:
-      "Works with version control, API testing, and team delivery practices to keep product work practical.",
+      "Works with version control, manual and automated testing, Linux basics, code review, and team delivery practices to keep product work practical.",
   },
 };
 
 const profiles = {
-  github: "",
-  linkedin: "",
+  github: "https://github.com/maheksehgal11",
+  linkedin: "https://www.linkedin.com/in/mahek-sehgal-/",
 };
 
 let activeFilter = "all";
